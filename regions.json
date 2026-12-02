@@ -1,0 +1,395 @@
+{
+ "image": {
+  "width": 2880,
+  "height": 2854
+ },
+ "world": {
+  "note": "world metres = (pixel - origin) / pixelsPerKm * 1000; z grows upward",
+  "originX": 4.7,
+  "originY": 2854.3,
+  "pxPerKmX": 400.33,
+  "pxPerKmY": 397.25
+ },
+ "regions": [
+  {
+   "index": 1,
+   "id": "GAS",
+   "name": "GAS",
+   "pixels": 54708,
+   "label_px": [
+    1140,
+    286
+   ],
+   "center_px": [
+    1232,
+    302
+   ],
+   "center_world": [
+    3066,
+    6425
+   ],
+   "area_km2": 0.34
+  },
+  {
+   "index": 2,
+   "id": "A1",
+   "name": "A1",
+   "pixels": 32131,
+   "label_px": [
+    1416,
+    286
+   ],
+   "center_px": [
+    1415,
+    291
+   ],
+   "center_world": [
+    3523,
+    6453
+   ],
+   "area_km2": 0.2
+  },
+  {
+   "index": 3,
+   "id": "A2",
+   "name": "A2",
+   "pixels": 48858,
+   "label_px": [
+    1632,
+    89
+   ],
+   "center_px": [
+    1603,
+    99
+   ],
+   "center_world": [
+    3992,
+    6936
+   ],
+   "area_km2": 0.31
+  },
+  {
+   "index": 4,
+   "id": "A3",
+   "name": "A3",
+   "pixels": 115289,
+   "label_px": [
+    1922,
+    223
+   ],
+   "center_px": [
+    1944,
+    203
+   ],
+   "center_world": [
+    4844,
+    6674
+   ],
+   "area_km2": 0.72
+  },
+  {
+   "index": 5,
+   "id": "A4",
+   "name": "A4",
+   "pixels": 57962,
+   "label_px": [
+    2236,
+    92
+   ],
+   "center_px": [
+    2217,
+    107
+   ],
+   "center_world": [
+    5526,
+    6916
+   ],
+   "area_km2": 0.36
+  },
+  {
+   "index": 6,
+   "id": "A5",
+   "name": "A5",
+   "pixels": 36977,
+   "label_px": [
+    1691,
+    444
+   ],
+   "center_px": [
+    1694,
+    448
+   ],
+   "center_world": [
+    4220,
+    6057
+   ],
+   "area_km2": 0.23
+  },
+  {
+   "index": 7,
+   "id": "A6",
+   "name": "A6",
+   "pixels": 28261,
+   "label_px": [
+    2057,
+    405
+   ],
+   "center_px": [
+    2094,
+    413
+   ],
+   "center_world": [
+    5219,
+    6146
+   ],
+   "area_km2": 0.18
+  },
+  {
+   "index": 8,
+   "id": "A7",
+   "name": "A7",
+   "pixels": 101749,
+   "label_px": [
+    1922,
+    643
+   ],
+   "center_px": [
+    1894,
+    614
+   ],
+   "center_world": [
+    4719,
+    5640
+   ],
+   "area_km2": 0.64
+  },
+  {
+   "index": 9,
+   "id": "WILL",
+   "name": "WILL",
+   "pixels": 72240,
+   "label_px": [
+    700,
+    900
+   ],
+   "center_px": [
+    691,
+    877
+   ],
+   "center_world": [
+    1714,
+    4977
+   ],
+   "area_km2": 0.45
+  },
+  {
+   "index": 10,
+   "id": "I-32",
+   "name": "I-32",
+   "pixels": 133340,
+   "label_px": [
+    1371,
+    861
+   ],
+   "center_px": [
+    1436,
+    814
+   ],
+   "center_world": [
+    3575,
+    5136
+   ],
+   "area_km2": 0.84
+  },
+  {
+   "index": 11,
+   "id": "SAW",
+   "name": "SAW",
+   "pixels": 121705,
+   "label_px": [
+    1043,
+    1129
+   ],
+   "center_px": [
+    1035,
+    1095
+   ],
+   "center_world": [
+    2574,
+    4429
+   ],
+   "area_km2": 0.77
+  },
+  {
+   "index": 12,
+   "id": "BITOP",
+   "name": "BITOP",
+   "pixels": 286654,
+   "label_px": [
+    2168,
+    1031
+   ],
+   "center_px": [
+    2165,
+    1036
+   ],
+   "center_world": [
+    5396,
+    4577
+   ],
+   "area_km2": 1.8
+  },
+  {
+   "index": 13,
+   "id": "COAL",
+   "name": "COAL",
+   "pixels": 115559,
+   "label_px": [
+    2601,
+    954
+   ],
+   "center_px": [
+    2580,
+    963
+   ],
+   "center_world": [
+    6433,
+    4761
+   ],
+   "area_km2": 0.73
+  },
+  {
+   "index": 14,
+   "id": "ROUND",
+   "name": "ROUND",
+   "pixels": 122118,
+   "label_px": [
+    1654,
+    1401
+   ],
+   "center_px": [
+    1703,
+    1389
+   ],
+   "center_world": [
+    4242,
+    3689
+   ],
+   "area_km2": 0.77
+  },
+  {
+   "index": 15,
+   "id": "RELOG",
+   "name": "RELOG",
+   "pixels": 441365,
+   "label_px": [
+    1013,
+    1624
+   ],
+   "center_px": [
+    1002,
+    1582
+   ],
+   "center_world": [
+    2491,
+    3203
+   ],
+   "area_km2": 2.78
+  },
+  {
+   "index": 16,
+   "id": "GUNFREY",
+   "name": "GUNFREY",
+   "pixels": 178076,
+   "label_px": [
+    1602,
+    1729
+   ],
+   "center_px": [
+    1679,
+    1769
+   ],
+   "center_world": [
+    4182,
+    2732
+   ],
+   "area_km2": 1.12
+  },
+  {
+   "index": 17,
+   "id": "VERNON",
+   "name": "VERNON",
+   "pixels": 298615,
+   "label_px": [
+    2124,
+    1729
+   ],
+   "center_px": [
+    2129,
+    1746
+   ],
+   "center_world": [
+    5306,
+    2790
+   ],
+   "area_km2": 1.88
+  },
+  {
+   "index": 18,
+   "id": "I-59",
+   "name": "I-59",
+   "pixels": 121550,
+   "label_px": [
+    2541,
+    1885
+   ],
+   "center_px": [
+    2516,
+    1844
+   ],
+   "center_world": [
+    6273,
+    2543
+   ],
+   "area_km2": 0.76
+  },
+  {
+   "index": 19,
+   "id": "FONDER",
+   "name": "FONDER",
+   "pixels": 155187,
+   "label_px": [
+    1475,
+    2054
+   ],
+   "center_px": [
+    1520,
+    2130
+   ],
+   "center_world": [
+    3785,
+    1823
+   ],
+   "area_km2": 0.98
+  },
+  {
+   "index": 20,
+   "id": "LUCKY",
+   "name": "LUCKY",
+   "pixels": 338106,
+   "label_px": [
+    1878,
+    2392
+   ],
+   "center_px": [
+    1892,
+    2377
+   ],
+   "center_world": [
+    4714,
+    1202
+   ],
+   "area_km2": 2.13
+  }
+ ]
+}

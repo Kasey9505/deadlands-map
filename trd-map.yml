@@ -1,0 +1,63 @@
+# Runs every time the Arma server sends a map update (TRD_WebMap in KaseysEcon),
+# or when you press "Run workflow" on the Actions tab (just rebuilds the page).
+# Saves the territory state, draws the map, publishes the web page,
+# and (if the DISCORD_WEBHOOK_URL secret is set) updates the map message in Discord.
+name: TRD map update
+
+on:
+  repository_dispatch:
+    types: [trd_map]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# One update at a time, in order
+concurrency:
+  group: trd-map
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install pillow numpy requests
+
+      - name: Save the update and draw the map
+        env:
+          # Passed through an environment variable so player names can't break the script
+          PAYLOAD: ${{ toJson(github.event.client_payload) }}
+        run: python tools/update.py
+
+      - name: Update the Discord map message
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python tools/discord.py
+        continue-on-error: true
+
+      - name: Save the state in the repo
+        run: |
+          git config user.name "trd-map-bot"
+          git config user.email "trd-map-bot@users.noreply.github.com"
+          git add data
+          git commit -m "Map update" || echo "Nothing changed"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

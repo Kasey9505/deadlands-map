@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deadlands Territory</title>
+<style>
+  :root { --bg:#141618; --panel:#1d2023; --line:#2c3035; --text:#e6e6e6; --dim:#9aa0a6; --green:#2ca365; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { padding:14px 20px; border-bottom:1px solid var(--line); display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; }
+  h1 { margin:0; font-size:20px; letter-spacing:.06em; }
+  #updated { color:var(--dim); font-size:13px; }
+  main { display:grid; grid-template-columns:minmax(0,1fr) 320px; gap:18px; padding:18px 20px; max-width:1700px; margin:0 auto; }
+  @media (max-width: 1000px) { main { grid-template-columns:1fr; } }
+  #map { width:100%; height:auto; border:1px solid var(--line); border-radius:6px; display:block; }
+  section { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:12px 14px; margin-bottom:14px; }
+  h2 { margin:0 0 8px; font-size:13px; text-transform:uppercase; letter-spacing:.08em; color:var(--dim); }
+  .row { display:flex; justify-content:space-between; gap:10px; padding:3px 0; border-bottom:1px solid var(--line); }
+  .row:last-child { border-bottom:0; }
+  .sw { display:inline-block; width:11px; height:11px; border:1px solid #000; margin-right:7px; vertical-align:-1px; }
+  .hot { color:#ff6b4a; font-weight:600; }
+  .sab { color:#e0b84a; font-weight:600; }
+  .time { color:var(--dim); font-size:12px; display:block; }
+</style>
+</head>
+<body>
+<header><h1>DEADLANDS TERRITORY</h1><span id="updated"></span></header>
+<main>
+  <div><img id="map" alt="Territory map"></div>
+  <aside>
+    <section><h2>Factions</h2><div id="factions"></div></section>
+    <section><h2>Areas</h2><div id="areas"></div></section>
+    <section><h2>Latest</h2><div id="history"></div></section>
+  </aside>
+</main>
+<script>
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+async function load() {
+  const bust = "?t=" + Date.now();
+  document.getElementById("map").src = "map.png" + bust;
+  const data = await (await fetch("state.json" + bust)).json();
+  const st = data.state || {}, owners = st.owners || {}, hot = new Set(st.contested || []);
+  const attackers = st.attackers || {}, sab = new Set(st.sabotaged || []);
+  const fac = data.factions || {};
+  const info = k => (k && fac[k] && !k.startsWith("_")) ? fac[k] : {name: k ? k : "Uncaptured", color: k ? "#888" : "#2ca365"};
+  document.getElementById("updated").textContent = st.updated ? "Updated " + st.updated : "No captures yet";
+
+  const counts = {};
+  for (const id of data.regions) { const o = owners[id] || ""; counts[o] = (counts[o] || 0) + 1; }
+  document.getElementById("factions").innerHTML = Object.entries(counts).sort((a, b) => b[1] - a[1])
+    .map(([k, n]) => `<div class="row"><span><span class="sw" style="background:${info(k).color}"></span>${esc(info(k).name)}</span><span>${n}</span></div>`).join("");
+
+  document.getElementById("areas").innerHTML = data.regions.map(id => {
+    const f = info(owners[id] || "");
+    const by = attackers[id] ? " by " + info(attackers[id]).name : "";
+    const tags = (hot.has(id) ? ` <span class="hot">under attack${esc(by)}</span>` : "") + (sab.has(id) ? ' <span class="sab">outpost sabotaged</span>' : "");
+    return `<div class="row"><span>${esc(id)}${tags}</span><span><span class="sw" style="background:${f.color}"></span>${esc(f.name)}</span></div>`;
+  }).join("");
+
+  document.getElementById("history").innerHTML = (st.history || []).slice(0, 15)
+    .map(h => `<div class="row"><span>${esc(h.text)}<span class="time">${esc(h.time)}</span></span></div>`).join("") || '<div class="row"><span>Nothing yet</span></div>';
+}
+load();
+setInterval(load, 60000);
+</script>
+</body>
+</html>
