@@ -19,10 +19,14 @@
   "ROUND": "",
   "SAW": "",
   "VERNON": "",
-  "WILL": ""
+  "WILL": "USRC_KE"
  },
  "contested": [],
  "history": [
+  {
+   "time": "2026-12-02 10:45:07",
+   "text": "WILL now belongs to USRC (admin)"
+  },
   {
    "time": "2026-12-02 10:43:38",
    "text": "RELOG now belongs to nobody (admin)"
@@ -32,7 +36,7 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-02 10:43:38",
+ "updated": "2026-12-02 10:45:07",
  "last_test": {
   "time": "2026-12-02 10:41:27",
   "by": "kasey9505",
