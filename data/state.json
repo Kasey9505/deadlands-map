@@ -15,7 +15,7 @@
   "I-32": "",
   "I-59": "",
   "LUCKY": "",
-  "RELOG": "NAR_KE",
+  "RELOG": "",
   "ROUND": "",
   "SAW": "",
   "VERNON": "",
@@ -24,11 +24,15 @@
  "contested": [],
  "history": [
   {
+   "time": "2026-12-02 10:43:38",
+   "text": "RELOG now belongs to nobody (admin)"
+  },
+  {
    "time": "2026-12-02 10:41:27",
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-02 10:40:31",
+ "updated": "2026-12-02 10:43:38",
  "last_test": {
   "time": "2026-12-02 10:41:27",
   "by": "kasey9505",
