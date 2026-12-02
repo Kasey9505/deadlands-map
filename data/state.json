@@ -1,7 +1,30 @@
 {
- "owners": {},
+ "owners": {
+  "A1": "",
+  "A2": "",
+  "A3": "",
+  "A4": "",
+  "A5": "",
+  "A6": "",
+  "A7": "",
+  "BITOP": "",
+  "COAL": "",
+  "FONDER": "",
+  "GAS": "",
+  "GUNFREY": "",
+  "I-32": "",
+  "I-59": "",
+  "LUCKY": "",
+  "RELOG": "NAR_KE",
+  "ROUND": "",
+  "SAW": "",
+  "VERNON": "",
+  "WILL": ""
+ },
  "contested": [],
  "history": [],
- "updated": "",
- "last_test": null
+ "updated": "2026-12-02 10:40:31",
+ "last_test": null,
+ "attackers": {},
+ "sabotaged": []
 }
