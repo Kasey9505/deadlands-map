@@ -22,9 +22,18 @@
   "WILL": ""
  },
  "contested": [],
- "history": [],
+ "history": [
+  {
+   "time": "2026-12-02 10:41:27",
+   "text": "Connection test from the server (by kasey9505)"
+  }
+ ],
  "updated": "2026-12-02 10:40:31",
- "last_test": null,
+ "last_test": {
+  "time": "2026-12-02 10:41:27",
+  "by": "kasey9505",
+  "players": 1
+ },
  "attackers": {},
  "sabotaged": []
 }
