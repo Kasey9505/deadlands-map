@@ -21,8 +21,14 @@
   "VERNON": "",
   "WILL": ""
  },
- "contested": [],
+ "contested": [
+  "RELOG"
+ ],
  "history": [
+  {
+   "time": "2026-12-08 23:47:13",
+   "text": "New Arizona Republic. declared a conquest on RELOG (held by nobody)"
+  },
   {
    "time": "2026-12-03 05:01:02",
    "text": "I-32 now belongs to New Arizona Republic. (admin)"
@@ -40,12 +46,14 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-08 23:36:20",
+ "updated": "2026-12-08 23:47:13",
  "last_test": {
   "time": "2026-12-02 10:41:27",
   "by": "kasey9505",
   "players": 1
  },
- "attackers": {},
+ "attackers": {
+  "RELOG": "NAR_KE"
+ },
  "sabotaged": []
 }
