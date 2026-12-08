@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-08 23:51:29",
+   "text": "New Arizona Republic. started capturing RELOG"
+  },
+  {
    "time": "2026-12-08 23:47:13",
    "text": "New Arizona Republic. declared a conquest on RELOG (held by nobody)"
   },
@@ -46,7 +50,7 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-08 23:48:13",
+ "updated": "2026-12-08 23:51:29",
  "last_test": {
   "time": "2026-12-02 10:41:27",
   "by": "kasey9505",
