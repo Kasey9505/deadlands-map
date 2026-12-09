@@ -15,16 +15,18 @@
   "I-32": "",
   "I-59": "",
   "LUCKY": "",
-  "RELOG": "",
+  "RELOG": "NAR_KE",
   "ROUND": "",
   "SAW": "",
   "VERNON": "",
   "WILL": ""
  },
- "contested": [
-  "RELOG"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-09 00:08:14",
+   "text": "RELOG now belongs to New Arizona Republic. (admin)"
+  },
   {
    "time": "2026-12-08 23:51:29",
    "text": "New Arizona Republic. started capturing RELOG"
@@ -50,14 +52,12 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-08 23:59:58",
+ "updated": "2026-12-09 00:08:14",
  "last_test": {
   "time": "2026-12-02 10:41:27",
   "by": "kasey9505",
   "players": 1
  },
- "attackers": {
-  "RELOG": "NAR_KE"
- },
+ "attackers": {},
  "sabotaged": []
 }
