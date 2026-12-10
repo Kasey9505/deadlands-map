@@ -15,7 +15,7 @@
   "I-32": "",
   "I-59": "",
   "LUCKY": "",
-  "RELOG": "NAR_KE",
+  "RELOG": "",
   "ROUND": "",
   "SAW": "",
   "VERNON": "",
@@ -52,7 +52,7 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-10 10:05:31",
+ "updated": "2026-12-10 11:08:20",
  "last_test": {
   "time": "2026-12-02 10:41:27",
   "by": "kasey9505",
