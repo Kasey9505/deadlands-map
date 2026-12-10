@@ -19,10 +19,14 @@
   "ROUND": "",
   "SAW": "NAR_KE",
   "VERNON": "",
-  "WILL": ""
+  "WILL": "USRC_KE"
  },
  "contested": [],
  "history": [
+  {
+   "time": "2026-12-10 12:11:04",
+   "text": "WILL now belongs to USRC (admin)"
+  },
   {
    "time": "2026-12-10 12:08:50",
    "text": "BITOP now belongs to Commonwealth (admin)"
@@ -68,7 +72,7 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-10 12:09:54",
+ "updated": "2026-12-10 12:11:04",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
