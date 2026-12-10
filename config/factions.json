@@ -1,11 +1,14 @@
 {
   "_help": "Keys are the in-game faction keys the server sends. Change 'name' and 'color' (hex) freely. Uncaptured areas stay green.",
-  "Waster":  { "name": "Wasters",  "color": "#9aa0a6" },
-  "Raiders": { "name": "Raiders",  "color": "#c8742e" },
-  "OOS":     { "name": "OOS",      "color": "#2f4fd0" },
-  "NAC":     { "name": "NAC",      "color": "#d4bd3a" },
-  "Legion":  { "name": "Legion",   "color": "#b3262c" },
-  "NAR_KE":  { "name": "NAR",      "color": "#d8cf9c" },
-  "USRC_KE": { "name": "USRC",     "color": "#e6e6e6" },
-  "Exiles":  { "name": "Exiles",   "color": "#9a35c8" }
+  "Waster":       { "name": "Wasters",             "color": "#9aa0a6" },
+  "Raiders":      { "name": "Raiders",             "color": "#c8742e" },
+  "OOS":          { "name": "OOS",                 "color": "#2f4fd0" },
+  "NAC":          { "name": "Colorado Federation", "color": "#d4bd3a" },
+  "Legion":       { "name": "Legion",              "color": "#b3262c" },
+  "NAR_KE":       { "name": "NAR",                 "color": "#d8cf9c" },
+  "USRC_KE":      { "name": "USRC",                "color": "#e6e6e6" },
+  "Exiles":       { "name": "Exiles",              "color": "#9a35c8" },
+  "GreyCoats":    { "name": "Raven Company",       "color": "#66717d" },
+  "Commonwealth": { "name": "Commonwealth",        "color": "#8a5a2b" },
+  "MAW":          { "name": "Cult of the Maw",     "color": "#e0569b" }
 }
