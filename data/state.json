@@ -12,7 +12,7 @@
   "FONDER": "",
   "GAS": "",
   "GUNFREY": "",
-  "I-32": "",
+  "I-32": "NAR_KE",
   "I-59": "",
   "LUCKY": "",
   "RELOG": "",
@@ -23,6 +23,10 @@
  },
  "contested": [],
  "history": [
+  {
+   "time": "2026-12-10 12:07:49",
+   "text": "I-32 now belongs to New Arizona Republic. (admin)"
+  },
   {
    "time": "2026-12-10 12:06:17",
    "text": "SAW now belongs to New Arizona Republic. (admin)"
@@ -60,7 +64,7 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-10 12:06:17",
+ "updated": "2026-12-10 12:07:49",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
