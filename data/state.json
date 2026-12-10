@@ -24,6 +24,10 @@
  "contested": [],
  "history": [
   {
+   "time": "2026-12-10 12:04:11",
+   "text": "Connection test from the server (by Kasey9505)"
+  },
+  {
    "time": "2026-12-09 00:08:14",
    "text": "RELOG now belongs to New Arizona Republic. (admin)"
   },
@@ -54,9 +58,9 @@
  ],
  "updated": "2026-12-10 11:08:20",
  "last_test": {
-  "time": "2026-12-02 10:41:27",
-  "by": "kasey9505",
-  "players": 1
+  "time": "2026-12-10 12:04:11",
+  "by": "Kasey9505",
+  "players": 4
  },
  "attackers": {},
  "sabotaged": []
