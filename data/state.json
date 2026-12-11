@@ -21,10 +21,12 @@
   "VERNON": "",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "BITOP"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-11 04:24:33",
+   "text": "Commonwealth held their outpost at BITOP against New Arizona Republic."
+  },
   {
    "time": "2026-12-11 03:54:41",
    "text": "New Arizona Republic. is raiding Commonwealth's outpost at BITOP"
@@ -94,14 +96,12 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-11 03:54:41",
+ "updated": "2026-12-11 04:24:33",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "BITOP": "NAR_KE"
- },
+ "attackers": {},
  "sabotaged": []
 }
