@@ -2,24 +2,24 @@
  "owners": {
   "A1": "",
   "A2": "",
-  "A3": "Raiders",
+  "A3": "",
   "A4": "",
   "A5": "",
   "A6": "",
   "A7": "",
-  "BITOP": "Commonwealth",
-  "COAL": "Commonwealth",
+  "BITOP": "",
+  "COAL": "",
   "FONDER": "",
   "GAS": "",
   "GUNFREY": "",
-  "I-32": "NAR_KE",
+  "I-32": "",
   "I-59": "",
   "LUCKY": "",
-  "RELOG": "",
-  "ROUND": "OOS",
-  "SAW": "NAR_KE",
+  "RELOG": "NAR_KE",
+  "ROUND": "",
+  "SAW": "",
   "VERNON": "",
-  "WILL": "USRC_KE"
+  "WILL": ""
  },
  "contested": [],
  "history": [
@@ -96,7 +96,7 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-11 09:36:28",
+ "updated": "2026-12-11 10:07:45",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
