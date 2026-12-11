@@ -21,8 +21,14 @@
   "VERNON": "",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "BITOP"
+ ],
  "history": [
+  {
+   "time": "2026-12-11 03:43:43",
+   "text": "New Arizona Republic. declared a raid on Commonwealth's outpost at BITOP"
+  },
   {
    "time": "2026-12-11 02:41:56",
    "text": "ROUND now belongs to Order Of Steel (admin)"
@@ -84,12 +90,14 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-11 02:41:56",
+ "updated": "2026-12-11 03:43:43",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "BITOP": "NAR_KE"
+ },
  "sabotaged": []
 }
