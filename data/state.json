@@ -21,10 +21,12 @@
   "VERNON": "",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "ROUND"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-11 21:30:40",
+   "text": "Order Of Steel held their outpost at ROUND against Order Exiles"
+  },
   {
    "time": "2026-12-11 21:00:48",
    "text": "Order Exiles is raiding Order Of Steel's outpost at ROUND"
@@ -106,14 +108,12 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-11 21:00:48",
+ "updated": "2026-12-11 21:30:40",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "ROUND": "Exiles"
- },
+ "attackers": {},
  "sabotaged": []
 }
