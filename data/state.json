@@ -21,8 +21,14 @@
   "VERNON": "",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "ROUND"
+ ],
  "history": [
+  {
+   "time": "2026-12-11 20:50:47",
+   "text": "Order Exiles declared a raid on Order Of Steel's outpost at ROUND"
+  },
   {
    "time": "2026-12-11 04:24:33",
    "text": "Commonwealth held their outpost at BITOP against New Arizona Republic."
@@ -96,12 +102,14 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-11 19:27:29",
+ "updated": "2026-12-11 20:50:47",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "ROUND": "Exiles"
+ },
  "sabotaged": []
 }
