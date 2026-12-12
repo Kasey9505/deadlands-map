@@ -9,7 +9,7 @@
   "A7": "",
   "BITOP": "Commonwealth",
   "COAL": "Commonwealth",
-  "FONDER": "",
+  "FONDER": "Legion",
   "GAS": "",
   "GUNFREY": "",
   "I-32": "NAR_KE",
@@ -21,10 +21,12 @@
   "VERNON": "",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "FONDER"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-12 23:36:35",
+   "text": "Legion captured FONDER"
+  },
   {
    "time": "2026-12-12 23:25:52",
    "text": "Legion started capturing FONDER"
@@ -142,14 +144,12 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-12 23:25:52",
+ "updated": "2026-12-12 23:36:35",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "FONDER": "Legion"
- },
+ "attackers": {},
  "sabotaged": []
 }
