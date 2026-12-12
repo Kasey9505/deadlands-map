@@ -21,8 +21,14 @@
   "VERNON": "",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "COAL"
+ ],
  "history": [
+  {
+   "time": "2026-12-12 00:10:14",
+   "text": "Order Exiles declared a raid on Commonwealth's outpost at COAL"
+  },
   {
    "time": "2026-12-11 21:30:40",
    "text": "Order Of Steel held their outpost at ROUND against Order Exiles"
@@ -108,12 +114,14 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-11 22:43:07",
+ "updated": "2026-12-12 00:10:14",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "COAL": "Exiles"
+ },
  "sabotaged": []
 }
