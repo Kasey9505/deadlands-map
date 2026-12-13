@@ -21,10 +21,12 @@
   "VERNON": "",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "ROUND"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-13 07:28:01",
+   "text": "Order Of Steel held their outpost at ROUND against New Arizona Republic."
+  },
   {
    "time": "2026-12-13 06:58:08",
    "text": "New Arizona Republic. is raiding Order Of Steel's outpost at ROUND"
@@ -178,15 +180,13 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-13 06:58:08",
+ "updated": "2026-12-13 07:28:01",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "ROUND": "NAR_KE"
- },
+ "attackers": {},
  "sabotaged": [
   "I-32"
  ]
