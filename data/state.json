@@ -24,6 +24,10 @@
  "contested": [],
  "history": [
   {
+   "time": "2026-12-13 07:36:35",
+   "text": "New Arizona Republic.'s outpost at I-32 is back in action"
+  },
+  {
    "time": "2026-12-13 07:28:01",
    "text": "Order Of Steel held their outpost at ROUND against New Arizona Republic."
   },
@@ -180,14 +184,12 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-13 07:28:01",
+ "updated": "2026-12-13 07:36:35",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
  "attackers": {},
- "sabotaged": [
-  "I-32"
- ]
+ "sabotaged": []
 }
