@@ -21,10 +21,12 @@
   "VERNON": "",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "SAW"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-13 23:34:24",
+   "text": "New Arizona Republic. held their outpost at SAW against Order Exiles"
+  },
   {
    "time": "2026-12-13 23:04:32",
    "text": "Order Exiles is raiding New Arizona Republic.'s outpost at SAW"
@@ -206,14 +208,12 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-13 23:04:32",
+ "updated": "2026-12-13 23:34:24",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "SAW": "Exiles"
- },
+ "attackers": {},
  "sabotaged": []
 }
