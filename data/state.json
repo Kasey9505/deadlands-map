@@ -21,8 +21,14 @@
   "VERNON": "",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "I-59"
+ ],
  "history": [
+  {
+   "time": "2026-12-14 16:00:55",
+   "text": "Colorado Federation declared a conquest on I-59 (held by nobody)"
+  },
   {
    "time": "2026-12-14 07:38:41",
    "text": "Order Of Steel held their outpost at ROUND against Legion"
@@ -220,12 +226,14 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-14 13:14:23",
+ "updated": "2026-12-14 16:00:55",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "I-59": "NAC"
+ },
  "sabotaged": []
 }
