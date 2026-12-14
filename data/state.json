@@ -21,8 +21,14 @@
   "VERNON": "",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "I-32"
+ ],
  "history": [
+  {
+   "time": "2026-12-14 20:14:03",
+   "text": "Commonwealth declared a raid on New Arizona Republic.'s outpost at I-32"
+  },
   {
    "time": "2026-12-14 16:15:13",
    "text": "Colorado Federation captured I-59"
@@ -232,12 +238,14 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-14 16:15:13",
+ "updated": "2026-12-14 20:14:03",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "I-32": "Commonwealth"
+ },
  "sabotaged": []
 }
