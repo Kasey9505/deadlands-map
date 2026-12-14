@@ -21,8 +21,14 @@
   "VERNON": "",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "ROUND"
+ ],
  "history": [
+  {
+   "time": "2026-12-14 06:57:26",
+   "text": "Legion declared a raid on Order Of Steel's outpost at ROUND"
+  },
   {
    "time": "2026-12-13 23:34:24",
    "text": "New Arizona Republic. held their outpost at SAW against Order Exiles"
@@ -208,12 +214,14 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-14 01:31:53",
+ "updated": "2026-12-14 06:57:26",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "ROUND": "Legion"
+ },
  "sabotaged": []
 }
