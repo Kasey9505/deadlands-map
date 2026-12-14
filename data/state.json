@@ -18,13 +18,15 @@
   "RELOG": "",
   "ROUND": "OOS",
   "SAW": "NAR_KE",
-  "VERNON": "",
+  "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "VERNON"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-14 21:27:57",
+   "text": "Colorado Federation captured VERNON"
+  },
   {
    "time": "2026-12-14 21:17:53",
    "text": "Colorado Federation started capturing VERNON"
@@ -254,14 +256,12 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-14 21:17:53",
+ "updated": "2026-12-14 21:27:57",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "VERNON": "NAC"
- },
+ "attackers": {},
  "sabotaged": []
 }
