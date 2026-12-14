@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-14 23:30:09",
+   "text": "USRC started capturing SAW"
+  },
+  {
    "time": "2026-12-14 23:26:53",
    "text": "USRC declared a conquest on SAW (held by New Arizona Republic.)"
   },
@@ -262,7 +266,7 @@
    "text": "Connection test from the server (by kasey9505)"
   }
  ],
- "updated": "2026-12-14 23:26:53",
+ "updated": "2026-12-14 23:30:09",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
