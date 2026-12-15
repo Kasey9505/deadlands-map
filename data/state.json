@@ -21,8 +21,14 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "ROUND"
+ ],
  "history": [
+  {
+   "time": "2026-12-15 02:21:20",
+   "text": "New Arizona Republic. declared a raid on Order Of Steel's outpost at ROUND"
+  },
   {
    "time": "2026-12-15 00:41:32",
    "text": "Order Of Steel captured RELOG"
@@ -258,18 +264,16 @@
   {
    "time": "2026-12-08 23:51:29",
    "text": "New Arizona Republic. started capturing RELOG"
-  },
-  {
-   "time": "2026-12-08 23:47:13",
-   "text": "New Arizona Republic. declared a conquest on RELOG (held by nobody)"
   }
  ],
- "updated": "2026-12-15 01:16:50",
+ "updated": "2026-12-15 02:21:20",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "ROUND": "NAR_KE"
+ },
  "sabotaged": []
 }
