@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-15 19:35:29",
+   "text": "Raiders started capturing A5"
+  },
+  {
    "time": "2026-12-15 19:30:23",
    "text": "Raiders declared a conquest on A5 (held by nobody)"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-11 02:41:56",
    "text": "ROUND now belongs to Order Of Steel (admin)"
-  },
-  {
-   "time": "2026-12-10 12:14:54",
-   "text": "A3 now belongs to Raiders (admin)"
   }
  ],
- "updated": "2026-12-15 19:30:23",
+ "updated": "2026-12-15 19:35:29",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
