@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "ROUND"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-15 05:31:03",
+   "text": "Legion knocked out Order Of Steel's outpost at ROUND"
+  },
   {
    "time": "2026-12-15 05:22:09",
    "text": "Legion is raiding Order Of Steel's outpost at ROUND"
@@ -260,20 +262,16 @@
   {
    "time": "2026-12-10 12:11:04",
    "text": "WILL now belongs to USRC (admin)"
-  },
-  {
-   "time": "2026-12-10 12:08:50",
-   "text": "BITOP now belongs to Commonwealth (admin)"
   }
  ],
- "updated": "2026-12-15 05:22:09",
+ "updated": "2026-12-15 05:31:03",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "ROUND": "Legion"
- },
- "sabotaged": []
+ "attackers": {},
+ "sabotaged": [
+  "ROUND"
+ ]
 }
