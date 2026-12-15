@@ -15,16 +15,18 @@
   "I-32": "NAR_KE",
   "I-59": "NAC",
   "LUCKY": "Legion",
-  "RELOG": "",
+  "RELOG": "OOS",
   "ROUND": "OOS",
   "SAW": "NAR_KE",
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "RELOG"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-15 00:41:32",
+   "text": "Order Of Steel captured RELOG"
+  },
   {
    "time": "2026-12-15 00:27:46",
    "text": "Order Of Steel started capturing RELOG"
@@ -260,20 +262,14 @@
   {
    "time": "2026-12-08 23:47:13",
    "text": "New Arizona Republic. declared a conquest on RELOG (held by nobody)"
-  },
-  {
-   "time": "2026-12-03 05:01:02",
-   "text": "I-32 now belongs to New Arizona Republic. (admin)"
   }
  ],
- "updated": "2026-12-15 00:27:46",
+ "updated": "2026-12-15 00:41:32",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "RELOG": "OOS"
- },
+ "attackers": {},
  "sabotaged": []
 }
