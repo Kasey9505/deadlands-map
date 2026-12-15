@@ -22,10 +22,13 @@
   "WILL": "USRC_KE"
  },
  "contested": [
-  "SAW",
   "RELOG"
  ],
  "history": [
+  {
+   "time": "2026-12-15 00:25:37",
+   "text": "New Arizona Republic. held SAW against USRC"
+  },
   {
    "time": "2026-12-15 00:24:03",
    "text": "Order Of Steel declared a conquest on RELOG (held by nobody)"
@@ -261,21 +264,16 @@
   {
    "time": "2026-12-02 10:45:07",
    "text": "WILL now belongs to USRC (admin)"
-  },
-  {
-   "time": "2026-12-02 10:43:38",
-   "text": "RELOG now belongs to nobody (admin)"
   }
  ],
- "updated": "2026-12-15 00:24:03",
+ "updated": "2026-12-15 00:25:37",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
  "attackers": {
-  "RELOG": "OOS",
-  "SAW": "USRC_KE"
+  "RELOG": "OOS"
  },
  "sabotaged": []
 }
