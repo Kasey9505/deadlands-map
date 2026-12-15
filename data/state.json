@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-15 23:00:17",
+   "text": "Colorado Federation started capturing GUNFREY"
+  },
+  {
    "time": "2026-12-15 22:55:53",
    "text": "Colorado Federation declared a conquest on GUNFREY (held by nobody)"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-11 21:30:40",
    "text": "Order Of Steel held their outpost at ROUND against Order Exiles"
-  },
-  {
-   "time": "2026-12-11 21:00:48",
-   "text": "Order Exiles is raiding Order Of Steel's outpost at ROUND"
   }
  ],
- "updated": "2026-12-15 22:55:53",
+ "updated": "2026-12-15 23:00:17",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
