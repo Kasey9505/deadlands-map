@@ -4,7 +4,7 @@
   "A2": "",
   "A3": "Raiders",
   "A4": "",
-  "A5": "",
+  "A5": "Raiders",
   "A6": "",
   "A7": "",
   "BITOP": "Commonwealth",
@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "A5"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-15 19:46:56",
+   "text": "Raiders captured A5"
+  },
   {
    "time": "2026-12-15 19:35:29",
    "text": "Raiders started capturing A5"
@@ -260,20 +262,14 @@
   {
    "time": "2026-12-11 03:43:43",
    "text": "New Arizona Republic. declared a raid on Commonwealth's outpost at BITOP"
-  },
-  {
-   "time": "2026-12-11 02:41:56",
-   "text": "ROUND now belongs to Order Of Steel (admin)"
   }
  ],
- "updated": "2026-12-15 19:35:29",
+ "updated": "2026-12-15 19:46:56",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "A5": "Raiders"
- },
+ "attackers": {},
  "sabotaged": []
 }
