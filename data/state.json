@@ -21,8 +21,14 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "GUNFREY"
+ ],
  "history": [
+  {
+   "time": "2026-12-15 22:55:53",
+   "text": "Colorado Federation declared a conquest on GUNFREY (held by nobody)"
+  },
   {
    "time": "2026-12-15 21:27:03",
    "text": "USRC captured SAW from New Arizona Republic."
@@ -258,18 +264,16 @@
   {
    "time": "2026-12-11 21:00:48",
    "text": "Order Exiles is raiding Order Of Steel's outpost at ROUND"
-  },
-  {
-   "time": "2026-12-11 20:50:47",
-   "text": "Order Exiles declared a raid on Order Of Steel's outpost at ROUND"
   }
  ],
- "updated": "2026-12-15 21:27:03",
+ "updated": "2026-12-15 22:55:53",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "GUNFREY": "NAC"
+ },
  "sabotaged": []
 }
