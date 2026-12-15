@@ -11,7 +11,7 @@
   "COAL": "Commonwealth",
   "FONDER": "Legion",
   "GAS": "",
-  "GUNFREY": "",
+  "GUNFREY": "NAC",
   "I-32": "NAR_KE",
   "I-59": "NAC",
   "LUCKY": "Legion",
@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "GUNFREY"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-15 23:10:19",
+   "text": "Colorado Federation captured GUNFREY"
+  },
   {
    "time": "2026-12-15 23:00:17",
    "text": "Colorado Federation started capturing GUNFREY"
@@ -260,20 +262,14 @@
   {
    "time": "2026-12-12 00:10:14",
    "text": "Order Exiles declared a raid on Commonwealth's outpost at COAL"
-  },
-  {
-   "time": "2026-12-11 21:30:40",
-   "text": "Order Of Steel held their outpost at ROUND against Order Exiles"
   }
  ],
- "updated": "2026-12-15 23:00:17",
+ "updated": "2026-12-15 23:10:19",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "GUNFREY": "NAC"
- },
+ "attackers": {},
  "sabotaged": []
 }
