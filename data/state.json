@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-15 00:27:46",
+   "text": "Order Of Steel started capturing RELOG"
+  },
+  {
    "time": "2026-12-15 00:25:37",
    "text": "New Arizona Republic. held SAW against USRC"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-03 05:01:02",
    "text": "I-32 now belongs to New Arizona Republic. (admin)"
-  },
-  {
-   "time": "2026-12-02 10:45:07",
-   "text": "WILL now belongs to USRC (admin)"
   }
  ],
- "updated": "2026-12-15 00:25:37",
+ "updated": "2026-12-15 00:27:46",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
