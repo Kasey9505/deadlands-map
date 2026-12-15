@@ -21,8 +21,14 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "A5"
+ ],
  "history": [
+  {
+   "time": "2026-12-15 19:30:23",
+   "text": "Raiders declared a conquest on A5 (held by nobody)"
+  },
   {
    "time": "2026-12-15 06:31:10",
    "text": "Order Of Steel's outpost at ROUND is back in action"
@@ -258,18 +264,16 @@
   {
    "time": "2026-12-10 12:14:54",
    "text": "A3 now belongs to Raiders (admin)"
-  },
-  {
-   "time": "2026-12-10 12:12:04",
-   "text": "COAL now belongs to Commonwealth (admin)"
   }
  ],
- "updated": "2026-12-15 14:17:46",
+ "updated": "2026-12-15 19:30:23",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "A5": "Raiders"
+ },
  "sabotaged": []
 }
