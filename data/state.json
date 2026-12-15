@@ -17,14 +17,16 @@
   "LUCKY": "Legion",
   "RELOG": "OOS",
   "ROUND": "OOS",
-  "SAW": "NAR_KE",
+  "SAW": "USRC_KE",
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "SAW"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-15 21:27:03",
+   "text": "USRC captured SAW from New Arizona Republic."
+  },
   {
    "time": "2026-12-15 21:13:36",
    "text": "USRC started capturing SAW"
@@ -260,20 +262,14 @@
   {
    "time": "2026-12-11 20:50:47",
    "text": "Order Exiles declared a raid on Order Of Steel's outpost at ROUND"
-  },
-  {
-   "time": "2026-12-11 04:24:33",
-   "text": "Commonwealth held their outpost at BITOP against New Arizona Republic."
   }
  ],
- "updated": "2026-12-15 21:13:36",
+ "updated": "2026-12-15 21:27:03",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "SAW": "USRC_KE"
- },
+ "attackers": {},
  "sabotaged": []
 }
