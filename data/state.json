@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-15 05:22:09",
+   "text": "Legion is raiding Order Of Steel's outpost at ROUND"
+  },
+  {
    "time": "2026-12-15 05:10:49",
    "text": "Legion declared a raid on Order Of Steel's outpost at ROUND"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-10 12:08:50",
    "text": "BITOP now belongs to Commonwealth (admin)"
-  },
-  {
-   "time": "2026-12-10 12:07:49",
-   "text": "I-32 now belongs to New Arizona Republic. (admin)"
   }
  ],
- "updated": "2026-12-15 05:10:49",
+ "updated": "2026-12-15 05:22:09",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
