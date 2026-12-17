@@ -21,8 +21,14 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "ROUND"
+ ],
  "history": [
+  {
+   "time": "2026-12-17 00:59:46",
+   "text": "New Arizona Republic. declared a conquest on ROUND (held by Order Of Steel)"
+  },
   {
    "time": "2026-12-15 23:10:19",
    "text": "Colorado Federation captured GUNFREY"
@@ -258,18 +264,16 @@
   {
    "time": "2026-12-12 00:21:21",
    "text": "Order Exiles is raiding Commonwealth's outpost at COAL"
-  },
-  {
-   "time": "2026-12-12 00:10:14",
-   "text": "Order Exiles declared a raid on Commonwealth's outpost at COAL"
   }
  ],
- "updated": "2026-12-16 21:14:39",
+ "updated": "2026-12-17 00:59:46",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "ROUND": "NAR_KE"
+ },
  "sabotaged": []
 }
