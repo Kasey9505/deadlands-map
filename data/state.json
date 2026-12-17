@@ -12,7 +12,7 @@
   "FONDER": "Legion",
   "GAS": "",
   "GUNFREY": "NAC",
-  "I-32": "NAR_KE",
+  "I-32": "USRC_KE",
   "I-59": "NAC",
   "LUCKY": "Legion",
   "RELOG": "OOS",
@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "I-32"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-17 21:42:50",
+   "text": "USRC captured I-32 from New Arizona Republic."
+  },
   {
    "time": "2026-12-17 21:22:08",
    "text": "USRC started capturing I-32"
@@ -260,20 +262,14 @@
   {
    "time": "2026-12-12 23:22:00",
    "text": "Legion declared a conquest on FONDER (held by nobody)"
-  },
-  {
-   "time": "2026-12-12 04:45:52",
-   "text": "Commonwealth held their outpost at BITOP against New Arizona Republic."
   }
  ],
- "updated": "2026-12-17 21:22:08",
+ "updated": "2026-12-17 21:42:50",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "I-32": "USRC_KE"
- },
+ "attackers": {},
  "sabotaged": []
 }
