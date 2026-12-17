@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-17 21:22:08",
+   "text": "USRC started capturing I-32"
+  },
+  {
    "time": "2026-12-17 21:17:32",
    "text": "USRC declared a conquest on I-32 (held by New Arizona Republic.)"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-12 04:45:52",
    "text": "Commonwealth held their outpost at BITOP against New Arizona Republic."
-  },
-  {
-   "time": "2026-12-12 04:16:00",
-   "text": "New Arizona Republic. is raiding Commonwealth's outpost at BITOP"
   }
  ],
- "updated": "2026-12-17 21:17:32",
+ "updated": "2026-12-17 21:22:08",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
