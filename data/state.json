@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-17 01:04:01",
+   "text": "New Arizona Republic. started capturing ROUND"
+  },
+  {
    "time": "2026-12-17 00:59:46",
    "text": "New Arizona Republic. declared a conquest on ROUND (held by Order Of Steel)"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-12 00:51:12",
    "text": "Commonwealth held their outpost at COAL against Order Exiles"
-  },
-  {
-   "time": "2026-12-12 00:21:21",
-   "text": "Order Exiles is raiding Commonwealth's outpost at COAL"
   }
  ],
- "updated": "2026-12-17 00:59:46",
+ "updated": "2026-12-17 01:04:01",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
