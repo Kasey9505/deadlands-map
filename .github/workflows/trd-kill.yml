@@ -1,0 +1,40 @@
+# Runs for every PvP kill the Arma server sends (TRD KillFeed.c, "killfeedMap": 1).
+# Draws both players on the map and posts the kill card with the picture to Discord.
+# Needs the repo secret KILLFEED_WEBHOOK_URL (the kill feed channel's webhook).
+# Kills don't wait for each other or for map updates, and nothing is saved to the repo.
+name: TRD kill card
+
+on:
+  repository_dispatch:
+    types: [trd_kill]
+
+permissions:
+  contents: read
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            assets/map_base.png
+            assets/terrain_hd.jpg
+            config/roads.json
+            config/regions.json
+            tools/killcard.py
+          sparse-checkout-cone-mode: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install pillow requests
+
+      - name: Draw the fight and post the card
+        env:
+          # Passed through an environment variable so player names can't break the script
+          PAYLOAD: ${{ toJson(github.event.client_payload) }}
+          KILLFEED_WEBHOOK_URL: ${{ secrets.KILLFEED_WEBHOOK_URL }}
+        run: python tools/killcard.py
