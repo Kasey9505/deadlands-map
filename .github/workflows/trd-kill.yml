@@ -23,7 +23,19 @@ jobs:
             config/roads.json
             config/regions.json
             tools/killcard.py
+            KillCard_upload/
           sparse-checkout-cone-mode: false
+
+      # The kill card files were uploaded inside KillCard_upload/ - put them where the script looks
+      - name: Put kill card files in place
+        run: |
+          if [ -d KillCard_upload ]; then
+            mkdir -p assets config tools
+            cp -n KillCard_upload/assets/* assets/ 2>/dev/null || true
+            cp -n KillCard_upload/config/* config/ 2>/dev/null || true
+            cp -n KillCard_upload/tools/* tools/ 2>/dev/null || true
+          fi
+          ls -la assets config tools
 
       - uses: actions/setup-python@v5
         with:
