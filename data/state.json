@@ -12,7 +12,7 @@
   "FONDER": "Legion",
   "GAS": "",
   "GUNFREY": "NAC",
-  "I-32": "USRC_KE",
+  "I-32": "NAR_KE",
   "I-59": "NAC",
   "LUCKY": "Legion",
   "RELOG": "OOS",
@@ -23,6 +23,10 @@
  },
  "contested": [],
  "history": [
+  {
+   "time": "2026-12-18 03:38:55",
+   "text": "I-32 now belongs to New Arizona Republic. (admin)"
+  },
   {
    "time": "2026-12-17 21:42:50",
    "text": "USRC captured I-32 from New Arizona Republic."
@@ -258,13 +262,9 @@
   {
    "time": "2026-12-12 23:25:52",
    "text": "Legion started capturing FONDER"
-  },
-  {
-   "time": "2026-12-12 23:22:00",
-   "text": "Legion declared a conquest on FONDER (held by nobody)"
   }
  ],
- "updated": "2026-12-17 21:42:50",
+ "updated": "2026-12-18 03:38:55",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
