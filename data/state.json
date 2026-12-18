@@ -6,7 +6,7 @@
   "A4": "",
   "A5": "Raiders",
   "A6": "",
-  "A7": "",
+  "A7": "Commonwealth",
   "BITOP": "Commonwealth",
   "COAL": "Commonwealth",
   "FONDER": "Legion",
@@ -21,9 +21,7 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "A7"
- ],
+ "contested": [],
  "history": [
   {
    "time": "2026-12-18 19:50:25",
@@ -266,14 +264,12 @@
    "text": "Legion declared a conquest on LUCKY (held by nobody)"
   }
  ],
- "updated": "2026-12-18 19:50:25",
+ "updated": "2026-12-18 20:21:27",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "A7": "Commonwealth"
- },
+ "attackers": {},
  "sabotaged": []
 }
