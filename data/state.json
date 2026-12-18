@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-18 19:50:25",
+   "text": "Commonwealth started capturing A7"
+  },
+  {
    "time": "2026-12-18 19:45:12",
    "text": "Commonwealth declared a conquest on A7 (held by nobody)"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-12 23:56:08",
    "text": "Legion declared a conquest on LUCKY (held by nobody)"
-  },
-  {
-   "time": "2026-12-12 23:36:35",
-   "text": "Legion captured FONDER"
   }
  ],
- "updated": "2026-12-18 19:45:12",
+ "updated": "2026-12-18 19:50:25",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
