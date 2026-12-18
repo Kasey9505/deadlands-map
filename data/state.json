@@ -21,8 +21,14 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "A7"
+ ],
  "history": [
+  {
+   "time": "2026-12-18 19:45:12",
+   "text": "Commonwealth declared a conquest on A7 (held by nobody)"
+  },
   {
    "time": "2026-12-18 03:38:55",
    "text": "I-32 now belongs to New Arizona Republic. (admin)"
@@ -258,18 +264,16 @@
   {
    "time": "2026-12-12 23:36:35",
    "text": "Legion captured FONDER"
-  },
-  {
-   "time": "2026-12-12 23:25:52",
-   "text": "Legion started capturing FONDER"
   }
  ],
- "updated": "2026-12-18 10:36:43",
+ "updated": "2026-12-18 19:45:12",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "A7": "Commonwealth"
+ },
  "sabotaged": []
 }
