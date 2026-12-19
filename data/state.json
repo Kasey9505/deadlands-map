@@ -22,10 +22,13 @@
   "WILL": "USRC_KE"
  },
  "contested": [
-  "ROUND",
   "FONDER"
  ],
  "history": [
+  {
+   "time": "2026-12-19 01:56:21",
+   "text": "Order Of Steel knocked out New Arizona Republic.'s outpost at ROUND"
+  },
   {
    "time": "2026-12-19 01:29:37",
    "text": "Order Of Steel is raiding New Arizona Republic.'s outpost at ROUND"
@@ -261,21 +264,18 @@
   {
    "time": "2026-12-13 06:36:28",
    "text": "Commonwealth knocked out New Arizona Republic.'s outpost at I-32"
-  },
-  {
-   "time": "2026-12-13 06:24:00",
-   "text": "Commonwealth is raiding New Arizona Republic.'s outpost at I-32"
   }
  ],
- "updated": "2026-12-19 01:29:37",
+ "updated": "2026-12-19 01:56:21",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
  "attackers": {
-  "FONDER": "OOS",
-  "ROUND": "OOS"
+  "FONDER": "OOS"
  },
- "sabotaged": []
+ "sabotaged": [
+  "ROUND"
+ ]
 }
