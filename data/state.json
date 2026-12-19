@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "A5"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-19 23:49:12",
+   "text": "USRC knocked out Raiders's outpost at A5"
+  },
   {
    "time": "2026-12-19 23:21:37",
    "text": "USRC is raiding Raiders's outpost at A5"
@@ -260,20 +262,16 @@
   {
    "time": "2026-12-13 19:39:49",
    "text": "Commonwealth declared a raid on New Arizona Republic.'s outpost at I-32"
-  },
-  {
-   "time": "2026-12-13 07:36:35",
-   "text": "New Arizona Republic.'s outpost at I-32 is back in action"
   }
  ],
- "updated": "2026-12-19 23:21:37",
+ "updated": "2026-12-19 23:49:12",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "A5": "USRC_KE"
- },
- "sabotaged": []
+ "attackers": {},
+ "sabotaged": [
+  "A5"
+ ]
 }
