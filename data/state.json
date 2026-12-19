@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-19 23:21:37",
+   "text": "USRC is raiding Raiders's outpost at A5"
+  },
+  {
    "time": "2026-12-19 23:09:58",
    "text": "USRC declared a raid on Raiders's outpost at A5"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-13 07:36:35",
    "text": "New Arizona Republic.'s outpost at I-32 is back in action"
-  },
-  {
-   "time": "2026-12-13 07:28:01",
-   "text": "Order Of Steel held their outpost at ROUND against New Arizona Republic."
   }
  ],
- "updated": "2026-12-19 23:09:58",
+ "updated": "2026-12-19 23:21:37",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
