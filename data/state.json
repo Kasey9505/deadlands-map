@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "FONDER"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-19 02:16:33",
+   "text": "Legion held FONDER against Order Of Steel"
+  },
   {
    "time": "2026-12-19 01:56:21",
    "text": "Order Of Steel knocked out New Arizona Republic.'s outpost at ROUND"
@@ -260,21 +262,15 @@
   {
    "time": "2026-12-13 06:48:31",
    "text": "New Arizona Republic. declared a raid on Order Of Steel's outpost at ROUND"
-  },
-  {
-   "time": "2026-12-13 06:36:28",
-   "text": "Commonwealth knocked out New Arizona Republic.'s outpost at I-32"
   }
  ],
- "updated": "2026-12-19 01:56:21",
+ "updated": "2026-12-19 02:16:33",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "FONDER": "OOS"
- },
+ "attackers": {},
  "sabotaged": [
   "ROUND"
  ]
