@@ -24,6 +24,10 @@
  "contested": [],
  "history": [
   {
+   "time": "2026-12-20 00:49:16",
+   "text": "Raiders's outpost at A5 is back in action"
+  },
+  {
    "time": "2026-12-19 23:49:12",
    "text": "USRC knocked out Raiders's outpost at A5"
   },
@@ -258,20 +262,14 @@
   {
    "time": "2026-12-13 19:50:25",
    "text": "Commonwealth is raiding New Arizona Republic.'s outpost at I-32"
-  },
-  {
-   "time": "2026-12-13 19:39:49",
-   "text": "Commonwealth declared a raid on New Arizona Republic.'s outpost at I-32"
   }
  ],
- "updated": "2026-12-19 23:49:12",
+ "updated": "2026-12-20 00:49:16",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
  "attackers": {},
- "sabotaged": [
-  "A5"
- ]
+ "sabotaged": []
 }
