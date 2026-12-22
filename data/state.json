@@ -10,7 +10,7 @@
   "BITOP": "Commonwealth",
   "COAL": "Commonwealth",
   "FONDER": "Legion",
-  "GAS": "",
+  "GAS": "USRC_KE",
   "GUNFREY": "NAC",
   "I-32": "NAR_KE",
   "I-59": "NAC",
@@ -23,6 +23,10 @@
  },
  "contested": [],
  "history": [
+  {
+   "time": "2026-12-22 06:35:26",
+   "text": "GAS now belongs to USRC (admin)"
+  },
   {
    "time": "2026-12-20 00:49:16",
    "text": "Raiders's outpost at A5 is back in action"
@@ -258,13 +262,9 @@
   {
    "time": "2026-12-13 20:20:17",
    "text": "New Arizona Republic. held their outpost at I-32 against Commonwealth"
-  },
-  {
-   "time": "2026-12-13 19:50:25",
-   "text": "Commonwealth is raiding New Arizona Republic.'s outpost at I-32"
   }
  ],
- "updated": "2026-12-21 20:36:39",
+ "updated": "2026-12-22 06:35:26",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
