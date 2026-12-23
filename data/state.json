@@ -21,8 +21,14 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "A2"
+ ],
  "history": [
+  {
+   "time": "2026-12-23 23:59:29",
+   "text": "Rocky Mountain Rangers declared a conquest on A2 (held by nobody)"
+  },
   {
    "time": "2026-12-23 03:48:17",
    "text": "Order Of Steel held their outpost at RELOG against Knights Templar Order"
@@ -258,18 +264,16 @@
   {
    "time": "2026-12-14 16:00:55",
    "text": "Colorado Federation declared a conquest on I-59 (held by nobody)"
-  },
-  {
-   "time": "2026-12-14 07:38:41",
-   "text": "Order Of Steel held their outpost at ROUND against Legion"
   }
  ],
- "updated": "2026-12-23 23:00:10",
+ "updated": "2026-12-23 23:59:29",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "A2": "Raiders"
+ },
  "sabotaged": []
 }
