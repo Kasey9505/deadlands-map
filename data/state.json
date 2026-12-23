@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-23 03:18:25",
+   "text": "Knights Templar Order is raiding Order Of Steel's outpost at RELOG"
+  },
+  {
    "time": "2026-12-23 03:07:44",
    "text": "Knights Templar Order declared a raid on Order Of Steel's outpost at RELOG"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-14 07:08:49",
    "text": "Legion is raiding Order Of Steel's outpost at ROUND"
-  },
-  {
-   "time": "2026-12-14 06:57:26",
-   "text": "Legion declared a raid on Order Of Steel's outpost at ROUND"
   }
  ],
- "updated": "2026-12-23 03:07:44",
+ "updated": "2026-12-23 03:18:25",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
