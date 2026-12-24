@@ -1,7 +1,7 @@
 {
  "owners": {
   "A1": "USRC_KE",
-  "A2": "",
+  "A2": "Raiders",
   "A3": "Raiders",
   "A4": "",
   "A5": "Raiders",
@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "A2"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-24 00:14:52",
+   "text": "Rocky Mountain Rangers captured A2"
+  },
   {
    "time": "2026-12-24 00:04:16",
    "text": "Rocky Mountain Rangers started capturing A2"
@@ -260,20 +262,14 @@
   {
    "time": "2026-12-14 16:15:13",
    "text": "Colorado Federation captured I-59"
-  },
-  {
-   "time": "2026-12-14 16:04:17",
-   "text": "Colorado Federation started capturing I-59"
   }
  ],
- "updated": "2026-12-24 00:06:16",
+ "updated": "2026-12-24 00:14:52",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "A2": "Raiders"
- },
+ "attackers": {},
  "sabotaged": []
 }
