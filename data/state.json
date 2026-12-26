@@ -6,7 +6,7 @@
   "A4": "",
   "A5": "Raiders",
   "A6": "",
-  "A7": "Commonwealth",
+  "A7": "Raiders",
   "BITOP": "Commonwealth",
   "COAL": "Commonwealth",
   "FONDER": "Legion",
@@ -23,6 +23,10 @@
  },
  "contested": [],
  "history": [
+  {
+   "time": "2026-12-26 01:58:54",
+   "text": "A7 now belongs to Rocky Mountain Rangers (admin)"
+  },
   {
    "time": "2026-12-24 00:14:52",
    "text": "Rocky Mountain Rangers captured A2"
@@ -258,13 +262,9 @@
   {
    "time": "2026-12-14 20:14:03",
    "text": "Commonwealth declared a raid on New Arizona Republic.'s outpost at I-32"
-  },
-  {
-   "time": "2026-12-14 16:15:13",
-   "text": "Colorado Federation captured I-59"
   }
  ],
- "updated": "2026-12-25 23:33:03",
+ "updated": "2026-12-26 01:58:54",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
