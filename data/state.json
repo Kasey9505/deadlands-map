@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-28 01:36:01",
+   "text": "Legion started capturing RELOG"
+  },
+  {
    "time": "2026-12-28 01:32:39",
    "text": "Legion declared a conquest on RELOG (held by Order Of Steel)"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-14 20:54:25",
    "text": "New Arizona Republic. held their outpost at I-32 against Commonwealth"
-  },
-  {
-   "time": "2026-12-14 20:24:32",
-   "text": "Commonwealth is raiding New Arizona Republic.'s outpost at I-32"
   }
  ],
- "updated": "2026-12-28 01:32:39",
+ "updated": "2026-12-28 01:36:01",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
