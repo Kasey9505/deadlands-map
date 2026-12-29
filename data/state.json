@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "RELOG"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-29 04:40:00",
+   "text": "Legion held their outpost at RELOG against Commonwealth"
+  },
   {
    "time": "2026-12-29 04:09:37",
    "text": "Commonwealth is raiding Legion's outpost at RELOG"
@@ -260,20 +262,14 @@
   {
    "time": "2026-12-15 00:25:37",
    "text": "New Arizona Republic. held SAW against USRC"
-  },
-  {
-   "time": "2026-12-15 00:24:03",
-   "text": "Order Of Steel declared a conquest on RELOG (held by nobody)"
   }
  ],
- "updated": "2026-12-29 04:09:37",
+ "updated": "2026-12-29 04:40:00",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "RELOG": "Commonwealth"
- },
+ "attackers": {},
  "sabotaged": []
 }
