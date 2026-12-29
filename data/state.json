@@ -21,8 +21,14 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "RELOG"
+ ],
  "history": [
+  {
+   "time": "2026-12-29 03:59:47",
+   "text": "Commonwealth declared a raid on Legion's outpost at RELOG"
+  },
   {
    "time": "2026-12-28 03:51:28",
    "text": "Colorado Federation captured LUCKY from Legion"
@@ -258,18 +264,16 @@
   {
    "time": "2026-12-14 23:30:09",
    "text": "USRC started capturing SAW"
-  },
-  {
-   "time": "2026-12-14 23:26:53",
-   "text": "USRC declared a conquest on SAW (held by New Arizona Republic.)"
   }
  ],
- "updated": "2026-12-29 02:56:33",
+ "updated": "2026-12-29 03:59:47",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "RELOG": "Commonwealth"
+ },
  "sabotaged": []
 }
