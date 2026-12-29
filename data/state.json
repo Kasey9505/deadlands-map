@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-29 06:02:41",
+   "text": "Raven Company is raiding Commonwealth's outpost at BITOP"
+  },
+  {
    "time": "2026-12-29 05:51:20",
    "text": "Raven Company declared a raid on Commonwealth's outpost at BITOP"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-15 00:41:32",
    "text": "Order Of Steel captured RELOG"
-  },
-  {
-   "time": "2026-12-15 00:27:46",
-   "text": "Order Of Steel started capturing RELOG"
   }
  ],
- "updated": "2026-12-29 05:51:20",
+ "updated": "2026-12-29 06:02:41",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
