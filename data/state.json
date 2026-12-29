@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "BITOP"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-29 06:08:22",
+   "text": "Raven Company knocked out Commonwealth's outpost at BITOP"
+  },
   {
    "time": "2026-12-29 06:02:41",
    "text": "Raven Company is raiding Commonwealth's outpost at BITOP"
@@ -260,20 +262,16 @@
   {
    "time": "2026-12-15 02:21:20",
    "text": "New Arizona Republic. declared a raid on Order Of Steel's outpost at ROUND"
-  },
-  {
-   "time": "2026-12-15 00:41:32",
-   "text": "Order Of Steel captured RELOG"
   }
  ],
- "updated": "2026-12-29 06:02:41",
+ "updated": "2026-12-29 06:08:22",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "BITOP": "GreyCoats"
- },
- "sabotaged": []
+ "attackers": {},
+ "sabotaged": [
+  "BITOP"
+ ]
 }
