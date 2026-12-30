@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-30 23:55:45",
+   "text": "Raven Company is raiding New Arizona Republic.'s outpost at ROUND"
+  },
+  {
    "time": "2026-12-30 23:44:12",
    "text": "Raven Company declared a raid on New Arizona Republic.'s outpost at ROUND"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-15 19:35:29",
    "text": "Raiders started capturing A5"
-  },
-  {
-   "time": "2026-12-15 19:30:23",
-   "text": "Raiders declared a conquest on A5 (held by nobody)"
   }
  ],
- "updated": "2026-12-30 23:44:12",
+ "updated": "2026-12-30 23:55:45",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
