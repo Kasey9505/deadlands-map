@@ -22,9 +22,14 @@
   "WILL": "USRC_KE"
  },
  "contested": [
-  "ROUND"
+  "ROUND",
+  "FONDER"
  ],
  "history": [
+  {
+   "time": "2026-12-30 23:56:51",
+   "text": "Knights Templar Order declared a raid on Legion's outpost at FONDER"
+  },
   {
    "time": "2026-12-30 23:55:45",
    "text": "Raven Company is raiding New Arizona Republic.'s outpost at ROUND"
@@ -260,19 +265,16 @@
   {
    "time": "2026-12-15 19:46:56",
    "text": "Raiders captured A5"
-  },
-  {
-   "time": "2026-12-15 19:35:29",
-   "text": "Raiders started capturing A5"
   }
  ],
- "updated": "2026-12-30 23:55:45",
+ "updated": "2026-12-30 23:56:51",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
  "attackers": {
+  "FONDER": "KTO",
   "ROUND": "GreyCoats"
  },
  "sabotaged": []
