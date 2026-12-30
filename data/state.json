@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-30 00:19:12",
+   "text": "USRC started capturing A2"
+  },
+  {
    "time": "2026-12-30 00:14:02",
    "text": "USRC declared a conquest on A2 (held by Rocky Mountain Rangers)"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-15 03:56:56",
    "text": "Order Of Steel's outpost at ROUND is back in action"
-  },
-  {
-   "time": "2026-12-15 02:56:50",
-   "text": "New Arizona Republic. knocked out Order Of Steel's outpost at ROUND"
   }
  ],
- "updated": "2026-12-30 00:14:02",
+ "updated": "2026-12-30 00:19:12",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
