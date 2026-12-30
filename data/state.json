@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "A2"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-30 01:40:10",
+   "text": "Rocky Mountain Rangers held A2 against USRC"
+  },
   {
    "time": "2026-12-30 00:19:12",
    "text": "USRC started capturing A2"
@@ -260,20 +262,14 @@
   {
    "time": "2026-12-15 05:10:49",
    "text": "Legion declared a raid on Order Of Steel's outpost at ROUND"
-  },
-  {
-   "time": "2026-12-15 03:56:56",
-   "text": "Order Of Steel's outpost at ROUND is back in action"
   }
  ],
- "updated": "2026-12-30 00:19:12",
+ "updated": "2026-12-30 01:40:10",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "A2": "USRC_KE"
- },
+ "attackers": {},
  "sabotaged": []
 }
