@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "SAW"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-31 06:34:45",
+   "text": "Raven Company knocked out USRC's outpost at SAW"
+  },
   {
    "time": "2026-12-31 06:26:08",
    "text": "Raven Company is raiding USRC's outpost at SAW"
@@ -260,20 +262,16 @@
   {
    "time": "2026-12-18 03:38:55",
    "text": "I-32 now belongs to New Arizona Republic. (admin)"
-  },
-  {
-   "time": "2026-12-17 21:42:50",
-   "text": "USRC captured I-32 from New Arizona Republic."
   }
  ],
- "updated": "2026-12-31 06:26:08",
+ "updated": "2026-12-31 06:34:45",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "SAW": "GreyCoats"
- },
- "sabotaged": []
+ "attackers": {},
+ "sabotaged": [
+  "SAW"
+ ]
 }
