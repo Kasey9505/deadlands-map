@@ -21,8 +21,14 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "GUNFREY"
+ ],
  "history": [
+  {
+   "time": "2026-12-31 02:37:21",
+   "text": "Raven Company declared a raid on Colorado Federation's outpost at GUNFREY"
+  },
   {
    "time": "2026-12-31 00:38:25",
    "text": "Legion held their outpost at FONDER against Knights Templar Order"
@@ -258,18 +264,16 @@
   {
    "time": "2026-12-15 22:55:53",
    "text": "Colorado Federation declared a conquest on GUNFREY (held by nobody)"
-  },
-  {
-   "time": "2026-12-15 21:27:03",
-   "text": "USRC captured SAW from New Arizona Republic."
   }
  ],
- "updated": "2026-12-31 01:12:07",
+ "updated": "2026-12-31 02:37:21",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "GUNFREY": "GreyCoats"
+ },
  "sabotaged": []
 }
