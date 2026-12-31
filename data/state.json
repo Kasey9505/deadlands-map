@@ -22,10 +22,13 @@
   "WILL": "USRC_KE"
  },
  "contested": [
-  "ROUND",
   "FONDER"
  ],
  "history": [
+  {
+   "time": "2026-12-31 00:25:36",
+   "text": "New Arizona Republic. held their outpost at ROUND against Raven Company"
+  },
   {
    "time": "2026-12-31 00:08:32",
    "text": "Knights Templar Order is raiding Legion's outpost at FONDER"
@@ -261,21 +264,16 @@
   {
    "time": "2026-12-15 21:13:36",
    "text": "USRC started capturing SAW"
-  },
-  {
-   "time": "2026-12-15 21:10:05",
-   "text": "USRC declared a conquest on SAW (held by New Arizona Republic.)"
   }
  ],
- "updated": "2026-12-31 00:08:32",
+ "updated": "2026-12-31 00:25:36",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
  "attackers": {
-  "FONDER": "KTO",
-  "ROUND": "GreyCoats"
+  "FONDER": "KTO"
  },
  "sabotaged": []
 }
