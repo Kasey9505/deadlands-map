@@ -21,8 +21,14 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "I-32"
+ ],
  "history": [
+  {
+   "time": "2026-12-31 03:41:09",
+   "text": "USRC declared a conquest on I-32 (held by New Arizona Republic.)"
+  },
   {
    "time": "2026-12-31 02:57:39",
    "text": "Raven Company knocked out Colorado Federation's outpost at GUNFREY"
@@ -258,19 +264,17 @@
   {
    "time": "2026-12-17 00:59:46",
    "text": "New Arizona Republic. declared a conquest on ROUND (held by Order Of Steel)"
-  },
-  {
-   "time": "2026-12-15 23:10:19",
-   "text": "Colorado Federation captured GUNFREY"
   }
  ],
- "updated": "2026-12-31 02:57:39",
+ "updated": "2026-12-31 03:41:09",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "I-32": "USRC_KE"
+ },
  "sabotaged": [
   "GUNFREY"
  ]
