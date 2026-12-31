@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-31 02:48:33",
+   "text": "Raven Company is raiding Colorado Federation's outpost at GUNFREY"
+  },
+  {
    "time": "2026-12-31 02:37:21",
    "text": "Raven Company declared a raid on Colorado Federation's outpost at GUNFREY"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-15 23:00:17",
    "text": "Colorado Federation started capturing GUNFREY"
-  },
-  {
-   "time": "2026-12-15 22:55:53",
-   "text": "Colorado Federation declared a conquest on GUNFREY (held by nobody)"
   }
  ],
- "updated": "2026-12-31 02:37:21",
+ "updated": "2026-12-31 02:48:33",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
