@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-31 03:57:48",
+   "text": "Colorado Federation's outpost at GUNFREY is back in action"
+  },
+  {
    "time": "2026-12-31 03:46:08",
    "text": "USRC started capturing I-32"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-17 01:46:35",
    "text": "New Arizona Republic. captured ROUND from Order Of Steel"
-  },
-  {
-   "time": "2026-12-17 01:04:01",
-   "text": "New Arizona Republic. started capturing ROUND"
   }
  ],
- "updated": "2026-12-31 03:46:08",
+ "updated": "2026-12-31 03:57:48",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
@@ -275,7 +275,5 @@
  "attackers": {
   "I-32": "USRC_KE"
  },
- "sabotaged": [
-  "GUNFREY"
- ]
+ "sabotaged": []
 }
