@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "FONDER"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-31 00:38:25",
+   "text": "Legion held their outpost at FONDER against Knights Templar Order"
+  },
   {
    "time": "2026-12-31 00:25:36",
    "text": "New Arizona Republic. held their outpost at ROUND against Raven Company"
@@ -260,20 +262,14 @@
   {
    "time": "2026-12-15 21:27:03",
    "text": "USRC captured SAW from New Arizona Republic."
-  },
-  {
-   "time": "2026-12-15 21:13:36",
-   "text": "USRC started capturing SAW"
   }
  ],
- "updated": "2026-12-31 00:25:36",
+ "updated": "2026-12-31 00:38:25",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "FONDER": "KTO"
- },
+ "attackers": {},
  "sabotaged": []
 }
