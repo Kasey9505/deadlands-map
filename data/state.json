@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2026-12-31 03:46:08",
+   "text": "USRC started capturing I-32"
+  },
+  {
    "time": "2026-12-31 03:41:09",
    "text": "USRC declared a conquest on I-32 (held by New Arizona Republic.)"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-17 01:04:01",
    "text": "New Arizona Republic. started capturing ROUND"
-  },
-  {
-   "time": "2026-12-17 00:59:46",
-   "text": "New Arizona Republic. declared a conquest on ROUND (held by Order Of Steel)"
   }
  ],
- "updated": "2026-12-31 03:41:09",
+ "updated": "2026-12-31 03:46:08",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
