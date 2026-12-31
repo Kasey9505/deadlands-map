@@ -24,6 +24,10 @@
  "contested": [],
  "history": [
   {
+   "time": "2026-12-31 07:34:52",
+   "text": "USRC's outpost at SAW is back in action"
+  },
+  {
    "time": "2026-12-31 06:34:45",
    "text": "Raven Company knocked out USRC's outpost at SAW"
   },
@@ -258,20 +262,14 @@
   {
    "time": "2026-12-18 19:45:12",
    "text": "Commonwealth declared a conquest on A7 (held by nobody)"
-  },
-  {
-   "time": "2026-12-18 03:38:55",
-   "text": "I-32 now belongs to New Arizona Republic. (admin)"
   }
  ],
- "updated": "2026-12-31 06:34:45",
+ "updated": "2026-12-31 07:34:52",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
  "attackers": {},
- "sabotaged": [
-  "SAW"
- ]
+ "sabotaged": []
 }
