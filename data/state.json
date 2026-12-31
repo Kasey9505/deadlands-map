@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "I-32"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2026-12-31 04:45:51",
+   "text": "New Arizona Republic. held I-32 against USRC"
+  },
   {
    "time": "2026-12-31 03:57:48",
    "text": "Colorado Federation's outpost at GUNFREY is back in action"
@@ -260,20 +262,14 @@
   {
    "time": "2026-12-17 21:17:32",
    "text": "USRC declared a conquest on I-32 (held by New Arizona Republic.)"
-  },
-  {
-   "time": "2026-12-17 01:46:35",
-   "text": "New Arizona Republic. captured ROUND from Order Of Steel"
   }
  ],
- "updated": "2026-12-31 03:57:48",
+ "updated": "2026-12-31 04:45:51",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "I-32": "USRC_KE"
- },
+ "attackers": {},
  "sabotaged": []
 }
