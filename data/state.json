@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "I-32"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2027-01-01 03:50:24",
+   "text": "New Arizona Republic. held their outpost at I-32 against Raven Company"
+  },
   {
    "time": "2027-01-01 03:20:33",
    "text": "Raven Company is raiding New Arizona Republic.'s outpost at I-32"
@@ -260,20 +262,14 @@
   {
    "time": "2026-12-19 01:56:21",
    "text": "Order Of Steel knocked out New Arizona Republic.'s outpost at ROUND"
-  },
-  {
-   "time": "2026-12-19 01:29:37",
-   "text": "Order Of Steel is raiding New Arizona Republic.'s outpost at ROUND"
   }
  ],
- "updated": "2027-01-01 03:20:33",
+ "updated": "2027-01-01 03:50:24",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "I-32": "GreyCoats"
- },
+ "attackers": {},
  "sabotaged": []
 }
