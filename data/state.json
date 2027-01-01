@@ -21,8 +21,14 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "RELOG"
+ ],
  "history": [
+  {
+   "time": "2027-01-01 01:16:31",
+   "text": "New Arizona Republic. declared a conquest on RELOG (held by Legion)"
+  },
   {
    "time": "2026-12-31 07:34:52",
    "text": "USRC's outpost at SAW is back in action"
@@ -258,18 +264,16 @@
   {
    "time": "2026-12-18 19:50:25",
    "text": "Commonwealth started capturing A7"
-  },
-  {
-   "time": "2026-12-18 19:45:12",
-   "text": "Commonwealth declared a conquest on A7 (held by nobody)"
   }
  ],
- "updated": "2027-01-01 00:36:41",
+ "updated": "2027-01-01 01:16:31",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "RELOG": "NAR_KE"
+ },
  "sabotaged": []
 }
