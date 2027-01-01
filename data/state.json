@@ -15,16 +15,18 @@
   "I-32": "NAR_KE",
   "I-59": "NAC",
   "LUCKY": "NAC",
-  "RELOG": "Legion",
+  "RELOG": "NAR_KE",
   "ROUND": "NAR_KE",
   "SAW": "USRC_KE",
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "RELOG"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2027-01-01 01:55:36",
+   "text": "New Arizona Republic. captured RELOG from Legion"
+  },
   {
    "time": "2027-01-01 01:21:04",
    "text": "New Arizona Republic. started capturing RELOG"
@@ -260,20 +262,14 @@
   {
    "time": "2026-12-19 01:19:40",
    "text": "Order Of Steel declared a raid on New Arizona Republic.'s outpost at ROUND"
-  },
-  {
-   "time": "2026-12-19 01:16:50",
-   "text": "Order Of Steel declared a conquest on FONDER (held by Legion)"
   }
  ],
- "updated": "2027-01-01 01:23:46",
+ "updated": "2027-01-01 01:55:36",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "RELOG": "NAR_KE"
- },
+ "attackers": {},
  "sabotaged": []
 }
