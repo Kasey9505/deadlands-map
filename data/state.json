@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2027-01-02 03:33:49",
+   "text": "USRC's outpost at A1 is back in action"
+  },
+  {
    "time": "2027-01-02 03:15:26",
    "text": "New Arizona Republic. is raiding Legion's outpost at RELOG"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-22 06:35:26",
    "text": "GAS now belongs to USRC (admin)"
-  },
-  {
-   "time": "2026-12-20 00:49:16",
-   "text": "Raiders's outpost at A5 is back in action"
   }
  ],
- "updated": "2027-01-02 03:25:16",
+ "updated": "2027-01-02 03:33:49",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
@@ -275,7 +275,5 @@
  "attackers": {
   "RELOG": "NAR_KE"
  },
- "sabotaged": [
-  "A1"
- ]
+ "sabotaged": []
 }
