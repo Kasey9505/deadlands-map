@@ -21,8 +21,14 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "GAS"
+ ],
  "history": [
+  {
+   "time": "2027-01-02 04:22:23",
+   "text": "Raven Company declared a raid on USRC's outpost at GAS"
+  },
   {
    "time": "2027-01-02 04:19:43",
    "text": "Rocky Mountain Rangers knocked out USRC's outpost at SAW"
@@ -258,19 +264,17 @@
   {
    "time": "2026-12-23 03:18:25",
    "text": "Knights Templar Order is raiding Order Of Steel's outpost at RELOG"
-  },
-  {
-   "time": "2026-12-23 03:07:44",
-   "text": "Knights Templar Order declared a raid on Order Of Steel's outpost at RELOG"
   }
  ],
- "updated": "2027-01-02 04:19:43",
+ "updated": "2027-01-02 04:22:23",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "GAS": "GreyCoats"
+ },
  "sabotaged": [
   "SAW",
   "RELOG"
