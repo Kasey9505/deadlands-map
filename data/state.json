@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "GAS"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2027-01-02 04:38:38",
+   "text": "Raven Company knocked out USRC's outpost at GAS"
+  },
   {
    "time": "2027-01-02 04:32:23",
    "text": "Raven Company is raiding USRC's outpost at GAS"
@@ -260,22 +262,17 @@
   {
    "time": "2026-12-23 23:59:29",
    "text": "Rocky Mountain Rangers declared a conquest on A2 (held by nobody)"
-  },
-  {
-   "time": "2026-12-23 03:48:17",
-   "text": "Order Of Steel held their outpost at RELOG against Knights Templar Order"
   }
  ],
- "updated": "2027-01-02 04:32:23",
+ "updated": "2027-01-02 04:38:38",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "GAS": "GreyCoats"
- },
+ "attackers": {},
  "sabotaged": [
+  "GAS",
   "SAW",
   "RELOG"
  ]
