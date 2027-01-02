@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2027-01-02 03:15:26",
+   "text": "New Arizona Republic. is raiding Legion's outpost at RELOG"
+  },
+  {
    "time": "2027-01-02 03:05:28",
    "text": "New Arizona Republic. declared a raid on Legion's outpost at RELOG"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-20 00:49:16",
    "text": "Raiders's outpost at A5 is back in action"
-  },
-  {
-   "time": "2026-12-19 23:49:12",
-   "text": "USRC knocked out Raiders's outpost at A5"
   }
  ],
- "updated": "2027-01-02 03:05:28",
+ "updated": "2027-01-02 03:15:26",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
