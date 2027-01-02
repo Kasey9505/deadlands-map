@@ -21,8 +21,14 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "SAW"
+ ],
  "history": [
+  {
+   "time": "2027-01-02 03:43:49",
+   "text": "Rocky Mountain Rangers declared a raid on USRC's outpost at SAW"
+  },
   {
    "time": "2027-01-02 03:42:30",
    "text": "New Arizona Republic. knocked out Legion's outpost at RELOG"
@@ -258,19 +264,17 @@
   {
    "time": "2026-12-22 07:00:17",
    "text": "USRC started capturing A1"
-  },
-  {
-   "time": "2026-12-22 06:56:43",
-   "text": "USRC declared a conquest on A1 (held by nobody)"
   }
  ],
- "updated": "2027-01-02 03:42:30",
+ "updated": "2027-01-02 03:43:49",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "SAW": "Raiders"
+ },
  "sabotaged": [
   "RELOG"
  ]
