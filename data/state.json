@@ -26,6 +26,10 @@
  ],
  "history": [
   {
+   "time": "2027-01-02 04:32:23",
+   "text": "Raven Company is raiding USRC's outpost at GAS"
+  },
+  {
    "time": "2027-01-02 04:22:23",
    "text": "Raven Company declared a raid on USRC's outpost at GAS"
   },
@@ -260,13 +264,9 @@
   {
    "time": "2026-12-23 03:48:17",
    "text": "Order Of Steel held their outpost at RELOG against Knights Templar Order"
-  },
-  {
-   "time": "2026-12-23 03:18:25",
-   "text": "Knights Templar Order is raiding Order Of Steel's outpost at RELOG"
   }
  ],
- "updated": "2027-01-02 04:22:23",
+ "updated": "2027-01-02 04:32:23",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
