@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "A1"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2027-01-02 02:33:49",
+   "text": "Commonwealth knocked out USRC's outpost at A1"
+  },
   {
    "time": "2027-01-02 02:21:05",
    "text": "Commonwealth is raiding USRC's outpost at A1"
@@ -260,20 +262,16 @@
   {
    "time": "2026-12-19 23:21:37",
    "text": "USRC is raiding Raiders's outpost at A5"
-  },
-  {
-   "time": "2026-12-19 23:09:58",
-   "text": "USRC declared a raid on Raiders's outpost at A5"
   }
  ],
- "updated": "2027-01-02 02:21:05",
+ "updated": "2027-01-02 02:33:49",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "A1": "Commonwealth"
- },
- "sabotaged": []
+ "attackers": {},
+ "sabotaged": [
+  "A1"
+ ]
 }
