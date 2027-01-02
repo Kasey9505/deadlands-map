@@ -24,6 +24,10 @@
  "contested": [],
  "history": [
   {
+   "time": "2027-01-02 04:42:31",
+   "text": "Legion's outpost at RELOG is back in action"
+  },
+  {
    "time": "2027-01-02 04:38:38",
    "text": "Raven Company knocked out USRC's outpost at GAS"
   },
@@ -258,13 +262,9 @@
   {
    "time": "2026-12-24 00:04:16",
    "text": "Rocky Mountain Rangers started capturing A2"
-  },
-  {
-   "time": "2026-12-23 23:59:29",
-   "text": "Rocky Mountain Rangers declared a conquest on A2 (held by nobody)"
   }
  ],
- "updated": "2027-01-02 04:38:38",
+ "updated": "2027-01-02 04:42:31",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
@@ -273,7 +273,6 @@
  "attackers": {},
  "sabotaged": [
   "GAS",
-  "SAW",
-  "RELOG"
+  "SAW"
  ]
 }
