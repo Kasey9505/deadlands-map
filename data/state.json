@@ -21,10 +21,12 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [
-  "RELOG"
- ],
+ "contested": [],
  "history": [
+  {
+   "time": "2027-01-02 03:42:30",
+   "text": "New Arizona Republic. knocked out Legion's outpost at RELOG"
+  },
   {
    "time": "2027-01-02 03:33:49",
    "text": "USRC's outpost at A1 is back in action"
@@ -260,20 +262,16 @@
   {
    "time": "2026-12-22 06:56:43",
    "text": "USRC declared a conquest on A1 (held by nobody)"
-  },
-  {
-   "time": "2026-12-22 06:35:26",
-   "text": "GAS now belongs to USRC (admin)"
   }
  ],
- "updated": "2027-01-02 03:33:49",
+ "updated": "2027-01-02 03:42:30",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {
-  "RELOG": "NAR_KE"
- },
- "sabotaged": []
+ "attackers": {},
+ "sabotaged": [
+  "RELOG"
+ ]
 }
