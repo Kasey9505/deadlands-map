@@ -21,8 +21,14 @@
   "VERNON": "NAC",
   "WILL": "USRC_KE"
  },
- "contested": [],
+ "contested": [
+  "RELOG"
+ ],
  "history": [
+  {
+   "time": "2027-01-02 03:05:28",
+   "text": "New Arizona Republic. declared a raid on Legion's outpost at RELOG"
+  },
   {
    "time": "2027-01-02 02:33:49",
    "text": "Commonwealth knocked out USRC's outpost at A1"
@@ -258,19 +264,17 @@
   {
    "time": "2026-12-19 23:49:12",
    "text": "USRC knocked out Raiders's outpost at A5"
-  },
-  {
-   "time": "2026-12-19 23:21:37",
-   "text": "USRC is raiding Raiders's outpost at A5"
   }
  ],
- "updated": "2027-01-02 02:33:49",
+ "updated": "2027-01-02 03:05:28",
  "last_test": {
   "time": "2026-12-10 12:04:11",
   "by": "Kasey9505",
   "players": 4
  },
- "attackers": {},
+ "attackers": {
+  "RELOG": "NAR_KE"
+ },
  "sabotaged": [
   "A1"
  ]
